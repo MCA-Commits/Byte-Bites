@@ -1,9 +1,14 @@
-Byte Bites is an online food ordering web application intended to let users explore restaurants, browse menus, add food items to their cart, place orders, and track order status.
+# Byte Bites
 
-## Login page
+Byte Bites is a responsive food-ordering storefront built with React and Vite. Browse restaurants, filter by cuisine, open a restaurant menu, add dishes to your cart, and complete a demo checkout.
 
-The current repository contains a standalone FoodieHub login UI in `index.html`, with styles in `styles.css` and form behavior in `app.js`. Serve the repository root with any static web server to try it; no build step or dependencies are required.
+## Run locally
 
-The login form validates its required email and password fields in the browser. Authentication is intentionally not simulated. To connect a backend, set the form's `data-login-endpoint` in `index.html` to the login API URL and set `data-home-url` to the actual home-page route. The endpoint should accept a JSON body containing `email`, `password`, and `rememberMe`, establish the authenticated session, and return a successful HTTP status only after authentication succeeds.
+```sh
+npm install
+npm run dev
+```
 
-Google sign-in and account registration are not configured. The Google button and password-recovery link show an explanatory message, and `register.html` is a registration placeholder until those flows are available.
+## Demo scope
+
+The login and sign-up pages validate form input but do not create accounts or authenticate users. Checkout lets you select a payment method and place a demo order, but it does not collect payment details, charge a card, or notify a restaurant. Connect trusted authentication and payment services before using these flows in production.

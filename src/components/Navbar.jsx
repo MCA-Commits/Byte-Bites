@@ -1,39 +1,83 @@
-export default function Navbar() {
+export default function Navbar({ cartCount = 0, onNavigate }) {
+  function handleNavigation(event, path) {
+    event.preventDefault();
+    onNavigate(path);
+  }
+
   return (
     <header className="site-header">
       <nav className="navbar page-shell" aria-label="Main navigation">
-        <a className="brand" href="/" aria-label="FoodieHub home">
+        <a
+          className="brand"
+          href="/"
+          onClick={(event) => handleNavigation(event, "/")}
+          aria-label="Byte Bites home"
+        >
           <span className="brand-mark" aria-hidden="true">
-            f
+            B
           </span>
           <span>
-            foodie<span>hub</span>
+            byte <span>bites</span>
           </span>
         </a>
 
         <div className="nav-links">
-          <a className="nav-link nav-link-active" href="/">
+          <a
+            className="nav-link nav-link-active"
+            href="/"
+            onClick={(event) => handleNavigation(event, "/")}
+          >
             Home
           </a>
-          <a className="nav-link" href="#restaurants">
-            Restaurants
+          <a
+            className="nav-link"
+            href="/#restaurants"
+            onClick={(event) => {
+              event.preventDefault();
+              onNavigate("/", "restaurants");
+            }}
+          >
+            Menu
           </a>
-          <a className="nav-link" href="#about">
+          <a
+            className="nav-link"
+            href="/#about"
+            onClick={(event) => {
+              event.preventDefault();
+              onNavigate("/", "about");
+            }}
+          >
             About
           </a>
         </div>
 
         <div className="nav-actions">
-          <a className="login-link" href="/login">
+          <a
+            className="login-link"
+            href="/login"
+            onClick={(event) => handleNavigation(event, "/login")}
+          >
             Log in
           </a>
-          <a className="cart-button" href="/cart">
+          <a
+            className="signup-link"
+            href="/signup"
+            onClick={(event) => handleNavigation(event, "/signup")}
+          >
+            Sign up
+          </a>
+          <a
+            className="cart-button"
+            href="/cart"
+            onClick={(event) => handleNavigation(event, "/cart")}
+            aria-label={`Cart, ${cartCount} items`}
+          >
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6" />
               <circle cx="10" cy="20" r="1.2" />
               <circle cx="18" cy="20" r="1.2" />
             </svg>
-            <span>Cart</span>
+            <span>Cart{cartCount > 0 ? ` (${cartCount})` : ""}</span>
           </a>
         </div>
       </nav>

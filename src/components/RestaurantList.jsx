@@ -4,6 +4,7 @@ export default function RestaurantList({
   restaurants,
   searchTerm,
   selectedCategory,
+  onSelectRestaurant,
 }) {
   const normalizedSearch = searchTerm.trim().toLowerCase();
   const normalizedCategory = selectedCategory.toLowerCase();
@@ -43,7 +44,11 @@ export default function RestaurantList({
       {filteredRestaurants.length > 0 ? (
         <div className="restaurant-grid">
           {filteredRestaurants.map((restaurant) => (
-            <RestaurantCard key={restaurant.id} restaurant={restaurant} />
+            <RestaurantCard
+              key={restaurant.id}
+              onSelect={() => onSelectRestaurant(restaurant.id)}
+              restaurant={restaurant}
+            />
           ))}
         </div>
       ) : (

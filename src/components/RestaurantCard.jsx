@@ -1,8 +1,12 @@
-export default function RestaurantCard({ restaurant }) {
+export default function RestaurantCard({ restaurant, onSelect }) {
   return (
     <a
       className="restaurant-card"
-      href={`/restaurant/${restaurant.id}`}
+      href={`/menu/${restaurant.id}`}
+      onClick={(event) => {
+        event.preventDefault();
+        onSelect();
+      }}
       aria-label={`View ${restaurant.name}, rated ${restaurant.rating}`}
     >
       <div className="restaurant-image-wrap">
@@ -13,14 +17,6 @@ export default function RestaurantCard({ restaurant }) {
           loading="lazy"
         />
         <span className="restaurant-offer">{restaurant.offer}</span>
-        <button
-          className="favorite-button"
-          type="button"
-          aria-label={`Save ${restaurant.name} to favorites`}
-          onClick={(event) => event.preventDefault()}
-        >
-          ♡
-        </button>
       </div>
       <div className="restaurant-info">
         <div className="restaurant-title-row">
