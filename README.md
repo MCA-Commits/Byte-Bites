@@ -1,3 +1,14 @@
-Byte Bites is an online food ordering web application developed using HTML, CSS, JavaScript, and React.js. The application allows users to explore restaurants, browse food menus, add their favourite food items to the cart, place orders, and track their order status.
+# FoodieHub
 
-The main objective of this project is to provide users with a simple, user-friendly, and convenient online food ordering experience. It offers an attractive interface with restaurant listings, food categories, special offers, and an easy checkout process.
+FoodieHub is a responsive food discovery and restaurant listing experience built with React and Vite. Browse popular restaurants, filter by cuisine, and search for your next favorite meal.
+
+## Run locally
+
+```sh
+npm install
+npm run dev
+```
+
+Create a production build with `npm run build`.
+
+The home page is the current project scope. Restaurant, login, and cart links are included as navigation entry points for their respective modules.
