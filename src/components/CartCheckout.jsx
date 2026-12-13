@@ -81,7 +81,11 @@ export default function CartCheckout({
                   <h3>{item.name}</h3>
                   <span>{currency(item.price)} each</span>
                 </div>
-                <div className="quantity-control">
+                <div
+                  className="quantity-control"
+                  role="group"
+                  aria-label={`Quantity controls for ${item.name}`}
+                >
                   <button
                     aria-label={`Remove one ${item.name}`}
                     onClick={() => onChangeQuantity(item.id, -1)}
