@@ -382,14 +382,44 @@ export default function Menu() {
         </section>
       </main>
 
-      <footer className="site-footer" id="about">
+      <section className="about-section page-container" id="about">
+        <div className="about-intro">
+          <span className="eyebrow">ABOUT BYTE-BITES</span>
+          <h2>Good food, thoughtfully brought together<span>.</span></h2>
+          <p>
+            Byte-Bites makes it easy to explore a menu full of familiar favorites
+            and new things to try. Find something that suits your craving, then
+            add your picks to the cart to see your order take shape.
+          </p>
+          <a className="about-cta" href="#menu">Explore the menu <span aria-hidden="true">→</span></a>
+        </div>
+        <div className="about-highlights">
+          <article className="about-card">
+            <span aria-hidden="true">01</span>
+            <h3>Variety for every craving</h3>
+            <p>Browse biryani, pizza, South Indian favorites, desserts, and more in one place.</p>
+          </article>
+          <article className="about-card">
+            <span aria-hidden="true">02</span>
+            <h3>Easy to explore</h3>
+            <p>Search for a dish or filter by category to find what sounds good right now.</p>
+          </article>
+          <article className="about-card">
+            <span aria-hidden="true">03</span>
+            <h3>Your picks, all together</h3>
+            <p>Add dishes to your cart and review item quantities and the running total.</p>
+          </article>
+        </div>
+      </section>
+
+      <footer className="site-footer">
         <div className="page-container footer-content">
           <a className="brand footer-brand" href="#home">
-            <span className="brand-mark" aria-hidden="true">f</span>
-            <span>Foodie<span className="brand-accent">Hub</span></span>
+            <span className="brand-mark" aria-hidden="true">B</span>
+            <span>Byte<span className="brand-accent">-Bites</span></span>
           </a>
           <p>Good food brings us together. Made with love, delivered with care.</p>
-          <span>© 2026 FoodieHub</span>
+          <span>© 2026 Byte-Bites</span>
         </div>
       </footer>
 

@@ -67,7 +67,7 @@ if (form) {
 
   document.querySelector("#forgot-password").addEventListener("click", (event) => {
     event.preventDefault();
-    showMessage("Password recovery isn't available yet. Please contact FoodieHub support for help.");
+    showMessage("Password recovery isn't available yet. Please contact Byte-Bites support for help.");
   });
 
   document.querySelector("#google-login").addEventListener("click", () => {

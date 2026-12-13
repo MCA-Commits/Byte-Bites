@@ -10,9 +10,9 @@ export default function Navbar({ cartCount, onCartClick }) {
   return (
     <header className="site-header">
       <nav className="navbar page-container" aria-label="Main navigation">
-        <a className="brand" href="#home" aria-label="FoodieHub home" onClick={closeMenu}>
-          <span className="brand-mark" aria-hidden="true">f</span>
-          <span>Foodie<span className="brand-accent">Hub</span></span>
+        <a className="brand" href="#home" aria-label="Byte-Bites home" onClick={closeMenu}>
+          <span className="brand-mark" aria-hidden="true">B</span>
+          <span>Byte<span className="brand-accent">-Bites</span></span>
         </a>
 
         <button
