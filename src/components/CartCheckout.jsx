@@ -132,7 +132,7 @@ export default function CartCheckout({
             <textarea
               autoComplete="street-address"
               name="address"
-              placeholder="House number, street, area"
+              placeholder="House, street, area, city, PIN code"
               required
               rows="3"
             />
