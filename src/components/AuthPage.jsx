@@ -52,6 +52,7 @@ export default function AuthPage({ mode, onNavigate }) {
           <label>
             Email address
             <input
+              autoCapitalize="none"
               autoComplete="email"
               name="email"
               placeholder="you@example.com"
