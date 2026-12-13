@@ -54,6 +54,7 @@ export default function AuthPage({ mode, onNavigate }) {
             <input
               autoCapitalize="none"
               autoComplete="email"
+              autoCorrect="off"
               name="email"
               placeholder="you@example.com"
               required
