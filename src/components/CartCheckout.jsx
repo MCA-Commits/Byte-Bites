@@ -165,7 +165,9 @@ export default function CartCheckout({
             <p><span>Delivery</span><span>{currency(deliveryFee)}</span></p>
             <p><span>Service fee</span><span>{currency(serviceFee)}</span></p>
             <p><span>Taxes</span><span>{currency(tax)}</span></p>
-            <p className="price-total"><strong>Total</strong><strong>{currency(total)}</strong></p>
+            <p className="price-total" aria-live="polite">
+              <strong>Total</strong><strong>{currency(total)}</strong>
+            </p>
           </div>
           <button className="action-button place-order-button" type="submit">
             Place demo order · {currency(total)}
