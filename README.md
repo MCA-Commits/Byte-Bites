@@ -7,3 +7,7 @@ Open the root `index.html` directly in a browser to try the sample menu, cart, c
 
 ## Order module setup
 For real order storage and tracking, use the PHP module in `orders/` with the server, database, and shared cart session configured above. The standalone browser demo is separate and does not submit orders to that module.
+
+
+
+thank you
