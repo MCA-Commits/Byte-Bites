@@ -3,6 +3,7 @@ import { useState } from "react";
 export default function AuthPage({ mode, onNavigate }) {
   const isSignup = mode === "signup";
   const [message, setMessage] = useState("");
+  const [isPasswordVisible, setIsPasswordVisible] = useState(false);
 
   function handleSubmit(event) {
     event.preventDefault();
@@ -32,7 +33,11 @@ export default function AuthPage({ mode, onNavigate }) {
             ? "Sign up to save your favorites and make your next order a breeze."
             : "Log in to pick up where your cravings left off."}
         </p>
-        <form className="auth-form" onSubmit={handleSubmit}>
+        <form
+          className="auth-form"
+          onChange={() => setMessage("")}
+          onSubmit={handleSubmit}
+        >
           {isSignup && (
             <label>
               Full name
@@ -56,14 +61,25 @@ export default function AuthPage({ mode, onNavigate }) {
           </label>
           <label>
             Password
-            <input
-              autoComplete={isSignup ? "new-password" : "current-password"}
-              minLength="8"
-              name="password"
-              placeholder="At least 8 characters"
-              required
-              type="password"
-            />
+            <div className="auth-password-field">
+              <input
+                autoComplete={isSignup ? "new-password" : "current-password"}
+                minLength="8"
+                name="password"
+                placeholder="At least 8 characters"
+                required
+                type={isPasswordVisible ? "text" : "password"}
+              />
+              <button
+                className="password-visibility-toggle"
+                type="button"
+                aria-label={isPasswordVisible ? "Hide password" : "Show password"}
+                aria-pressed={isPasswordVisible}
+                onClick={() => setIsPasswordVisible((visible) => !visible)}
+              >
+                {isPasswordVisible ? "Hide" : "Show"}
+              </button>
+            </div>
           </label>
           {isSignup && (
             <label>
@@ -78,6 +94,23 @@ export default function AuthPage({ mode, onNavigate }) {
               />
             </label>
           )}
+          {!isSignup && (
+            <div className="auth-options">
+              <label className="remember-choice">
+                <input name="rememberMe" type="checkbox" />
+                <span>Remember me</span>
+              </label>
+              <button
+                className="inline-link"
+                onClick={() =>
+                  setMessage("Password recovery isn't available in this demo yet.")
+                }
+                type="button"
+              >
+                Forgot password?
+              </button>
+            </div>
+          )}
           {message && (
             <p className="auth-message" role="status">
               {message}
@@ -86,6 +119,18 @@ export default function AuthPage({ mode, onNavigate }) {
           <button className="action-button auth-submit" type="submit">
             {isSignup ? "Create account" : "Log in"}
           </button>
+          {!isSignup && (
+            <>
+              <div className="auth-divider"><span>or</span></div>
+              <button
+                className="auth-google-button"
+                onClick={() => setMessage("Google sign-in isn't configured in this demo yet.")}
+                type="button"
+              >
+                Continue with Google
+              </button>
+            </>
+          )}
         </form>
         <p className="auth-switch">
           {isSignup ? "Already have an account?" : "New to Byte Bites?"}{" "}
