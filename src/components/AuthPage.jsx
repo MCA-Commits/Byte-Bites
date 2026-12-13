@@ -42,6 +42,7 @@ export default function AuthPage({ mode, onNavigate }) {
             <label>
               Full name
               <input
+                autoCapitalize="words"
                 autoComplete="name"
                 name="name"
                 placeholder="Your name"
