@@ -31,7 +31,7 @@ export default function Navbar({ cartCount, onCartClick }) {
           <a href="#home" onClick={closeMenu}>Home</a>
           <a className="nav-link-active" href="#menu" onClick={closeMenu}>Menu</a>
           <a href="#about" onClick={closeMenu}>About</a>
-          <a href="/" onClick={closeMenu}>Login</a>
+          <a href="/login.html" onClick={closeMenu}>Login</a>
           <button className="cart-button" type="button" onClick={() => {
             closeMenu();
             onCartClick();
