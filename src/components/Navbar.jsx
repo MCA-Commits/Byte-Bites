@@ -1,4 +1,4 @@
-export default function Navbar({ cartCount = 0, onNavigate }) {
+export default function Navbar({ cartCount = 0, wishlistCount = 0, onNavigate }) {
   function handleNavigation(event, path) {
     event.preventDefault();
     onNavigate(path);
@@ -65,6 +65,17 @@ export default function Navbar({ cartCount = 0, onNavigate }) {
             onClick={(event) => handleNavigation(event, "/signup")}
           >
             Sign up
+          </a>
+          <a
+            className="wishlist-button"
+            href="/wishlist"
+            onClick={(event) => handleNavigation(event, "/wishlist")}
+            aria-label={`Wishlist, ${wishlistCount} restaurants`}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21.2l7.8-7.7a5.5 5.5 0 0 0 1-8.9Z" />
+            </svg>
+            <span>Wishlist{wishlistCount > 0 ? ` (${wishlistCount})` : ""}</span>
           </a>
           <a
             className="cart-button"

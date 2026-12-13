@@ -8,6 +8,7 @@ import Navbar from "../components/Navbar.jsx";
 import Offers from "../components/Offers.jsx";
 import RestaurantMenu from "../components/RestaurantMenu.jsx";
 import RestaurantList from "../components/RestaurantList.jsx";
+import Wishlist from "../components/Wishlist.jsx";
 import { menuItems } from "../data/menu.js";
 import { restaurants } from "../data/restaurants.js";
 import "../styles/Home.css";
@@ -18,6 +19,13 @@ export default function Home() {
   const [selectedCategory, setSelectedCategory] = useState("");
   const [cart, setCart] = useState([]);
   const [order, setOrder] = useState(null);
+  const [favorites, setFavorites] = useState(() => {
+    try {
+      return JSON.parse(window.localStorage.getItem("byte-bites-wishlist")) || [];
+    } catch {
+      return [];
+    }
+  });
 
   useEffect(() => {
     const handlePopState = () => setPath(window.location.pathname);
@@ -30,8 +38,14 @@ export default function Home() {
       ? "Sign up | Byte Bites"
       : path === "/login"
         ? "Log in | Byte Bites"
+        : path === "/wishlist"
+          ? "Wishlist | Byte Bites"
         : "Byte Bites — Good food, good mood";
   }, [path]);
+
+  useEffect(() => {
+    window.localStorage.setItem("byte-bites-wishlist", JSON.stringify(favorites));
+  }, [favorites]);
 
   function navigate(nextPath, sectionId) {
     if (window.location.pathname !== nextPath) {
@@ -72,6 +86,14 @@ export default function Home() {
     );
   }
 
+  function toggleFavorite(restaurantId) {
+    setFavorites((current) =>
+      current.includes(restaurantId)
+        ? current.filter((id) => id !== restaurantId)
+        : [...current, restaurantId],
+    );
+  }
+
   const quantities = Object.fromEntries(
     cart.map(({ itemId, quantity }) => [itemId, quantity]),
   );
@@ -91,6 +113,7 @@ export default function Home() {
     <>
       <Navbar
         cartCount={cartCount}
+        wishlistCount={favorites.length}
         onNavigate={navigate}
       />
       {path === "/login" || path === "/signup" ? (
@@ -109,6 +132,19 @@ export default function Home() {
               setCart([]);
             }}
             order={order}
+          />
+          <Footer onNavigate={navigate} />
+        </>
+      ) : path === "/wishlist" ? (
+        <>
+          <Wishlist
+            restaurants={restaurants.filter((restaurant) =>
+              favorites.includes(restaurant.id),
+            )}
+            favorites={favorites}
+            onToggleFavorite={toggleFavorite}
+            onSelectRestaurant={(id) => navigate(`/menu/${id}`)}
+            onNavigate={navigate}
           />
           <Footer onNavigate={navigate} />
         </>
@@ -139,6 +175,8 @@ export default function Home() {
               restaurants={restaurants}
               searchTerm={searchTerm}
               selectedCategory={selectedCategory}
+              favorites={favorites}
+              onToggleFavorite={toggleFavorite}
             />
             <Offers />
           </main>

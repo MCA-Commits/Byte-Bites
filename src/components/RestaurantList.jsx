@@ -5,6 +5,8 @@ export default function RestaurantList({
   searchTerm,
   selectedCategory,
   onSelectRestaurant,
+  favorites = [],
+  onToggleFavorite,
 }) {
   const normalizedSearch = searchTerm.trim().toLowerCase();
   const normalizedCategory = selectedCategory.toLowerCase();
@@ -48,6 +50,8 @@ export default function RestaurantList({
               key={restaurant.id}
               onSelect={() => onSelectRestaurant(restaurant.id)}
               restaurant={restaurant}
+              isFavorite={favorites.includes(restaurant.id)}
+              onToggleFavorite={onToggleFavorite}
             />
           ))}
         </div>
