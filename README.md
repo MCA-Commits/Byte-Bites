@@ -1,6 +1,6 @@
 # Byte Bites
 
-Byte Bites is a responsive food-ordering storefront built with React and Vite. Browse restaurants, filter by cuisine, save favorites to a wishlist, open a restaurant menu, add dishes to your cart, and complete a demo checkout.
+Byte Bites is a responsive food-ordering storefront built with React and Vite. Browse and sort restaurants, search menus, save favorites to a wishlist, add dishes to your cart, and complete a demo checkout.
 
 ## Run locally
 
