@@ -118,6 +118,7 @@ export default function CartCheckout({
             <input
               autoComplete="tel"
               inputMode="numeric"
+              maxLength="10"
               name="phone"
               pattern="[0-9]{10}"
               placeholder="10-digit mobile number"
