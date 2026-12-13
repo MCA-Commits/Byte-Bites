@@ -2,7 +2,6 @@
   "name": "byte-bites",
   "version": "1.0.0",
   "description": "Byte Bites is an online food ordering web application intended to let users explore restaurants, browse menus, add food items to their cart, place orders, and track order status.",
-  "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "vite",

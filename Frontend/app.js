@@ -75,16 +75,12 @@ if (form) {
   });
 
   emailInput.addEventListener("input", () => {
-    if (emailInput.getAttribute("aria-invalid") === "true") {
-      setFieldError(emailInput, "");
-    }
+    if (emailInput.getAttribute("aria-invalid") === "true") setFieldError(emailInput, "");
     clearMessage();
   });
 
   passwordInput.addEventListener("input", () => {
-    if (passwordInput.getAttribute("aria-invalid") === "true") {
-      setFieldError(passwordInput, "");
-    }
+    if (passwordInput.getAttribute("aria-invalid") === "true") setFieldError(passwordInput, "");
     clearMessage();
   });
 
@@ -93,8 +89,7 @@ if (form) {
     clearMessage();
 
     if (!validateForm()) {
-      const firstInvalid = form.querySelector('[aria-invalid="true"]');
-      firstInvalid.focus();
+      form.querySelector('[aria-invalid="true"]').focus();
       return;
     }
 
@@ -127,7 +122,7 @@ if (form) {
         return;
       }
 
-      window.location.assign(form.dataset.homeUrl || "/");
+      window.location.assign(form.dataset.homeUrl || "../");
     } catch {
       showMessage("We couldn't reach the login service. Check your connection and try again.");
     } finally {
