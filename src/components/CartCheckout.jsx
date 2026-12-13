@@ -115,7 +115,13 @@ export default function CartCheckout({
           <h2>Delivery details</h2>
           <label>
             Full name
-            <input autoComplete="name" name="name" placeholder="Your name" required />
+            <input
+              autoCapitalize="words"
+              autoComplete="name"
+              name="name"
+              placeholder="Your name"
+              required
+            />
           </label>
           <label>
             Phone number
