@@ -143,7 +143,8 @@ export default function AuthPage({ mode, onNavigate }) {
           </button>
         </p>
         <p className="demo-disclaimer">
-          Demo storefront only. Your credentials are not sent or stored.
+          Demo only: authentication isn't connected, and credentials or
+          remembered sessions aren't stored.
         </p>
       </section>
     </main>
