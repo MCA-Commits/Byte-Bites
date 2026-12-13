@@ -1,7 +1,20 @@
 import { useMemo, useState } from "react";
 import Navbar from "../components/Navbar.jsx";
 
-const categories = ["All", "Biryani", "Pizza", "Burger", "South Indian", "Chinese", "Desserts"];
+const categories = [
+  "All",
+  "Biryani",
+  "Pizza",
+  "Burger",
+  "South Indian",
+  "Chinese",
+  "Desserts",
+  "Indian Curries",
+  "Salads",
+  "Japanese",
+  "Breakfast",
+  "Drinks"
+];
 
 const dishes = [
   {
@@ -143,6 +156,66 @@ const dishes = [
     description: "Soft, golden milk dumplings soaked in fragrant sugar syrup.",
     image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=85",
     tag: "Sweet treat"
+  },
+  {
+    id: 15,
+    name: "Paneer Butter Masala",
+    category: "Indian Curries",
+    price: 239,
+    rating: 4.8,
+    description: "Soft paneer in a creamy tomato gravy with warming spices.",
+    image: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=85",
+    tag: "Veg"
+  },
+  {
+    id: 16,
+    name: "Tandoori Chicken Tikka",
+    category: "Indian Curries",
+    price: 269,
+    rating: 4.7,
+    description: "Smoky, yogurt-marinated chicken grilled with Indian spices.",
+    image: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=900&q=85",
+    tag: "Chef's pick"
+  },
+  {
+    id: 17,
+    name: "Garden Fresh Salad",
+    category: "Salads",
+    price: 179,
+    rating: 4.5,
+    description: "Crisp greens, cherry tomatoes, cucumber and a light dressing.",
+    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85",
+    tag: "Fresh"
+  },
+  {
+    id: 18,
+    name: "California Sushi Roll",
+    category: "Japanese",
+    price: 329,
+    rating: 4.6,
+    description: "A colorful sushi roll with avocado, cucumber and crisp vegetables.",
+    image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=85",
+    tag: "Popular"
+  },
+  {
+    id: 19,
+    name: "Blueberry Pancakes",
+    category: "Breakfast",
+    price: 199,
+    rating: 4.8,
+    description: "Fluffy pancakes topped with blueberries and maple syrup.",
+    image: "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=900&q=85",
+    tag: "Sweet treat"
+  },
+  {
+    id: 20,
+    name: "Mango Smoothie",
+    category: "Drinks",
+    price: 129,
+    rating: 4.7,
+    description: "A cool, creamy mango blend made for a refreshing break.",
+    image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85",
+    tag: "Refreshing"
   }
 ];
 
