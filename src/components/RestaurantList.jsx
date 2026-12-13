@@ -1,3 +1,4 @@
+import { useState } from "react";
 import RestaurantCard from "./RestaurantCard.jsx";
 
 export default function RestaurantList({
@@ -8,6 +9,7 @@ export default function RestaurantList({
   favorites = [],
   onToggleFavorite,
 }) {
+  const [sortBy, setSortBy] = useState("recommended");
   const normalizedSearch = searchTerm.trim().toLowerCase();
   const normalizedCategory = selectedCategory.toLowerCase();
   const filteredRestaurants = restaurants.filter((restaurant) => {
@@ -21,6 +23,19 @@ export default function RestaurantList({
       !normalizedCategory || restaurant.tags.includes(normalizedCategory);
 
     return matchesSearch && matchesCategory;
+  });
+  const sortedRestaurants = [...filteredRestaurants].sort((first, second) => {
+    if (sortBy === "rating") {
+      return Number(second.rating) - Number(first.rating);
+    }
+    if (sortBy === "delivery") {
+      return parseInt(first.deliveryTime, 10) - parseInt(second.deliveryTime, 10);
+    }
+    if (sortBy === "price") {
+      return parseInt(first.priceForTwo.replace(/\D/g, ""), 10) -
+        parseInt(second.priceForTwo.replace(/\D/g, ""), 10);
+    }
+    return 0;
   });
 
   return (
@@ -38,14 +53,29 @@ export default function RestaurantList({
               : "Popular near you"}
           </h2>
         </div>
-        <p className="restaurant-count">
-          {filteredRestaurants.length} places to make you smile
-        </p>
+        <div className="restaurant-tools">
+          <label className="restaurant-sort">
+            <span>Sort by</span>
+            <select
+              value={sortBy}
+              onChange={(event) => setSortBy(event.target.value)}
+              aria-label="Sort restaurants"
+            >
+              <option value="recommended">Recommended</option>
+              <option value="rating">Top rated</option>
+              <option value="delivery">Fastest delivery</option>
+              <option value="price">Lowest price</option>
+            </select>
+          </label>
+          <p className="restaurant-count">
+            {filteredRestaurants.length} places to make you smile
+          </p>
+        </div>
       </div>
 
-      {filteredRestaurants.length > 0 ? (
+      {sortedRestaurants.length > 0 ? (
         <div className="restaurant-grid">
-          {filteredRestaurants.map((restaurant) => (
+          {sortedRestaurants.map((restaurant) => (
             <RestaurantCard
               key={restaurant.id}
               onSelect={() => onSelectRestaurant(restaurant.id)}

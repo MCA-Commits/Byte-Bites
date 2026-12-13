@@ -461,6 +461,31 @@ input:focus-visible {
   font-size: 11px;
 }
 
+.restaurant-tools {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.restaurant-sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #77716e;
+  font-size: 11px;
+}
+
+.restaurant-sort select {
+  min-height: 34px;
+  padding: 0 28px 0 10px;
+  border: 1px solid #eee8e5;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
 .category-list {
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
@@ -1860,6 +1885,12 @@ input:focus-visible {
   .heading-note,
   .restaurant-count {
     font-size: 10px;
+  }
+
+  .restaurant-tools {
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
   }
 
   .category-list {
