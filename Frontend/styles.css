@@ -74,6 +74,7 @@ input {
   width: 28px;
   height: 28px;
   max-width: 100%;
+  color: #2563eb;
   object-fit: contain;
 }
 
