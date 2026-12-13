@@ -66,6 +66,7 @@ export default function AuthPage({ mode, onNavigate }) {
             Password
             <div className="auth-password-field">
               <input
+                autoCapitalize="none"
                 autoComplete={isSignup ? "new-password" : "current-password"}
                 minLength="8"
                 name="password"
@@ -88,6 +89,7 @@ export default function AuthPage({ mode, onNavigate }) {
             <label>
               Confirm password
               <input
+                autoCapitalize="none"
                 autoComplete="new-password"
                 minLength="8"
                 name="confirmPassword"
