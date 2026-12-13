@@ -64,7 +64,7 @@
   align-items: center;
   gap: 34px;
   color: #676467;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
 }
 
@@ -87,7 +87,7 @@
   border-radius: 12px;
   background: #fff;
   color: var(--ink);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700;
   transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
 }
@@ -116,7 +116,7 @@
   border-radius: 999px;
   background: var(--red);
   color: #fff;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .nav-toggle {
@@ -145,7 +145,7 @@
 .hero-kicker,
 .eyebrow {
   color: var(--red);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -162,7 +162,7 @@
 
 .hero-kicker span {
   color: #f2a13f;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .hero h1 {
@@ -182,7 +182,7 @@
   max-width: 440px;
   margin: 0;
   color: #757174;
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.8;
 }
 
@@ -196,7 +196,7 @@
   background: var(--red);
   box-shadow: 0 8px 18px #0f766e33;
   color: #fff;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700;
   transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease;
 }
@@ -290,13 +290,13 @@
 }
 
 .hero-note strong {
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .hero-note small {
   margin-top: 3px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .hero-sparkle {
@@ -347,7 +347,7 @@
   justify-content: space-between;
   border-top: 1px solid #efdfda;
   color: #777174;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .hero-bottom > span:first-child {
@@ -397,7 +397,7 @@
 .section-heading > div > p {
   margin: 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .search-box {
@@ -434,7 +434,7 @@
   outline: 0;
   background: transparent;
   color: var(--ink);
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .search-box input::placeholder {
@@ -470,7 +470,7 @@
   border-radius: 999px;
   background: #fff;
   color: #625e61;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   transition: color 160ms ease, background 160ms ease, border-color 160ms ease, transform 160ms ease;
 }
@@ -498,7 +498,7 @@
 .results-row p {
   margin: 0;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .results-row p strong {
@@ -512,7 +512,7 @@
 
 .delivery-promise {
   color: #777174;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .delivery-promise span {
@@ -571,7 +571,7 @@
   border-radius: 7px;
   background: #fff;
   box-shadow: 0 2px 8px #2c20151a;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
 }
 
@@ -607,7 +607,7 @@
 .food-title-row h3 {
   margin: 0;
   font-family: "Manrope", sans-serif;
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 700;
   letter-spacing: -0.3px;
 }
@@ -615,7 +615,7 @@
 .food-price {
   flex: 0 0 auto;
   color: var(--red);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 800;
 }
 
@@ -623,7 +623,7 @@
   min-height: 39px;
   margin: 8px 0 14px;
   color: #898387;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.65;
 }
 
@@ -639,7 +639,7 @@
 .food-category {
   overflow: hidden;
   color: #817b7e;
-  font-size: 11px;
+  font-size: 12px;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -656,7 +656,7 @@
   border-radius: 8px;
   background: #eff9f5;
   color: var(--red);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   transition: color 160ms ease, background 160ms ease, border-color 160ms ease;
 }
@@ -689,14 +689,14 @@
 .cart-empty h3 {
   margin: 13px 0 5px;
   font-family: "Manrope", sans-serif;
-  font-size: 18px;
+  font-size: 20px;
 }
 
 .empty-results p,
 .cart-empty p {
   margin: 0;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .empty-results button,
@@ -707,7 +707,7 @@
   border-radius: 9px;
   background: var(--red);
   color: #fff;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -731,7 +731,7 @@
 .footer-content > p,
 .footer-content > span:last-child {
   color: #c4bdbe;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .footer-content > p {
@@ -819,14 +819,14 @@
 
 .cart-item-info h3 {
   margin: 0;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
 }
 
 .cart-item-info p {
   margin: 6px 0 0;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .cart-item-actions {
@@ -836,7 +836,7 @@
 }
 
 .cart-item-actions strong {
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .cart-item-actions button {
@@ -844,7 +844,7 @@
   border: 0;
   background: transparent;
   color: var(--red);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
 }
 
@@ -864,7 +864,7 @@
 .cart-note {
   margin: 7px 0 0;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .cart-empty {
@@ -993,7 +993,7 @@
 
   .hero-copy > p {
     max-width: 450px;
-    font-size: 14px;
+    font-size: 15px;
   }
 
   .hero-visual {
@@ -1022,7 +1022,7 @@
 
   .hero-bottom {
     min-height: 48px;
-    font-size: 10px;
+    font-size: 12px;
   }
 
   .hero-bottom > span:last-child {
@@ -1054,7 +1054,7 @@
   }
 
   .delivery-promise {
-    font-size: 10px;
+    font-size: 12px;
   }
 
   .food-grid {
@@ -1075,17 +1075,17 @@
   }
 
   .food-title-row h3 {
-    font-size: 13px;
+    font-size: 15px;
   }
 
   .food-price {
-    font-size: 13px;
+    font-size: 15px;
   }
 
   .food-description {
     min-height: 55px;
     margin: 7px 0 10px;
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .food-card-footer {
