@@ -117,10 +117,12 @@ export default function CartCheckout({
             Phone number
             <input
               autoComplete="tel"
-              minLength="10"
+              inputMode="numeric"
               name="phone"
+              pattern="[0-9]{10}"
               placeholder="10-digit mobile number"
               required
+              title="Enter a 10-digit mobile number using digits only."
               type="tel"
             />
           </label>
