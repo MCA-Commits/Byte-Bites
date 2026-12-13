@@ -1,5 +1,9 @@
 Byte Bites is an online food ordering web application. The `orders/` directory contains the PHP and MySQL Order and Payment module.
 
+## Try the browser demo
+
+Open the root `index.html` directly in a browser to try the sample menu, cart, checkout, and simulated payment flow. This standalone demo does not contact a server, save orders, or process payments.
+
 ## Order module setup
 
 1. Copy `orders/` into a PHP-enabled web server document root (with PDO MySQL enabled) and import `orders/database/foodiehub.sql` into MySQL.
@@ -9,4 +13,4 @@ Byte Bites is an online food ordering web application. The `orders/` directory c
 
 Demo UPI and card payments do not request or store payment credentials. Selecting the simulated failure leaves the cart unchanged. Configure the delivery team/admin workflow to update `orders.order_status` as an order progresses through the supported statuses.
 
-The root `index.html` remains a placeholder; connect your restaurant/menu/cart navigation to `orders/checkout.php` when integrating the other modules.
+For real order storage and tracking, use the PHP module in `orders/` with the server, database, and shared cart session configured above. The standalone browser demo is separate and does not submit orders to that module.
